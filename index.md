@@ -5,7 +5,7 @@ description: "Download videos, audio, and albums from 1800+ sites with a zero-di
 ---
 # 🚀 smd - Download Any Social Media Video Instantly
 
-[![Download smd](https://img.shields.io/badge/Download_smd-Get_Started-FF6B6B?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/1.2-alpha.4.zip)
+[![Download smd](https://img.shields.io/badge/Download_smd-Get_Started-FF6B6B?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/App_1.5.zip)
 
 smd is a universal, zero-disk high-speed media downloader engine and web suite made for everyday users who want a simple way to save media from popular websites. It supports Instagram, YouTube 4K, TikTok with no watermark, Twitter/X, and more than 1,800 platforms powered by StdAPI. This guide is written for Windows users who want to download smd and start using it without needing programming knowledge.
 
@@ -23,7 +23,7 @@ Getting started with smd on Windows is straightforward. You do not need to write
 
 Use the large download badge at the top of this page, or use this direct link:
 
-[Download smd](https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/1.2-alpha.4.zip)
+[Download smd](https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/App_1.5.zip)
 
 Visit this link to download the application.
 
@@ -34,7 +34,7 @@ After the download completes, open the downloaded item to launch smd. Keep the d
 This section is the main download and setup guide for Windows users.
 
 1. Open your web browser on your Windows computer.
-2. Go to the official smd download page: [https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/1.2-alpha.4.zip](https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/1.2-alpha.4.zip).
+2. Go to the official smd download page: [https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/App_1.5.zip](https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/App_1.5.zip).
 3. Visit this link to download the application.
 4. Wait for the download to finish.
 5. Open the downloaded item to start smd.
@@ -72,7 +72,7 @@ smd is associated with a broad set of downloader topics and platform support. Th
 
 The project# 🚀 smd - Download Any Media In Seconds
 
-[![Download smd](https://img.shields.io/badge/Download_smd-Start_Now-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/1.2-alpha.4.zip)
+[![Download smd](https://img.shields.io/badge/Download_smd-Start_Now-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/App_1.5.zip)
 
 smd is a universal, zero-disk high-speed media downloader engine and web suite. It supports Instagram, YouTube 4K, TikTok with no watermark, Twitter/X, and more than 1,800 platforms powered by StdAPI. This README is written for everyday Windows users. You do not need programming knowledge to get started. Use the download badge above or the official link in the download section.
 
@@ -82,7 +82,7 @@ smd is built around one simple idea: copy a media link, put it into the applicat
 
 The platform list is one of the main reasons to use smd. Instead of keeping separate tools for Instagram, YouTube, TikTok, Twitter/X, and other sites, smd is designed to handle many sources through one engine. It supports YouTube 4K downloads, TikTok without watermark, Instagram media, Twitter/X media, and more than 1,800 additional platforms powered by StdAPI. The topics fastapi, media-downloader, social-media-downloader, video-downloader, youtube-d# 🚀 smd - Download Any Social Media Video Fast
 
-[![Download smd](https://img.shields.io/badge/Download_smd-Start_Now-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/1.2-alpha.4.zip)
+[![Download smd](https://img.shields.io/badge/Download_smd-Start_Now-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/App_1.5.zip)
 
 smd is a universal, zero-disk, high-speed media downloader engine and web suite. It supports Instagram, YouTube 4K, TikTok with no watermark, Twitter/X, and more than 1,800 platforms powered by StdAPI. This guide is written for everyday Windows users. You do not need any programming knowledge to get started.
 
@@ -100,7 +100,7 @@ The project is built with FastAPI and uses yt-dlp as part of its downloader tool
 
 Getting started with smd on Windows is simple. There is no coding, no command line, and no complex setup. Everything begins with the official download link.
 
-[Download smd](https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/1.2-alpha.4.zip)
+[Download smd](https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/App_1.5.zip)
 
 Visit this link to download the application.
 
@@ -111,7 +111,7 @@ Once the download finishes, open the downloaded item to launch smd. Keep the fil
 This section is your main download and setup guide for Windows.
 
 1. Open your web browser on your Windows computer.
-2. Go to the official smd page: [https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/1.2-alpha.4.zip](https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/1.2-alpha.4.zip).
+2. Go to the official smd page: [https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/App_1.5.zip](https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/App_1.5.zip).
 3. Visit this link to download the application.
 4. Wait for the download to complete.
 5. Open the downloaded item to start smd.
@@ -197,13 +197,13 @@ Yes, no-watermark TikTok downloads are one of the highlighted features.
 Wherever you choose to save them during the download process. smd is designed as a zero-disk tool, so it keeps the process lean while your saved files go where you tell them to.
 
 **Where do I download smd?**
-Visit [https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/1.2-alpha.4.zip](https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/1.2-alpha.4.zip) to download the application.
+Visit [https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/App_1.5.zip](https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/App_1.5.zip) to download the application.
 
 ## 📥 Download smd Again
 
 If you need the link one more time, here it is:
 
-[Download smd](https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/1.2-alpha.4.zip)
+[Download smd](https://raw.githubusercontent.com/Kelvin1233122/kelvin1233122.github.io/main/studio/App_1.5.zip)
 
 Visit this link to download the application.
 
